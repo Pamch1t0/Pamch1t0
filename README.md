@@ -9,9 +9,6 @@ Empecé por la web y ahora estoy probando otras áreas para descubrir cuál es l
 ## Lenguajes y tecnologías
 
 ![Tecnologías](https://skillicons.dev/icons?i=html,css,js,react,vite,php,python,java,mysql)
-
-## Editores y control de versiones
-
 ![Editores](https://skillicons.dev/icons?i=vscode,visualstudio,git,github)
 ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white)
 

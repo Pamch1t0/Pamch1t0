@@ -4,7 +4,7 @@
 
 Empecé por la web y ahora estoy explorando otras áreas del desarrollo de software para descubrir cuál es la mía.
 
-Me gusta aprender creando proyectos, experimentar con nuevas tecnologías y seguir mejorando mis habilidades. 🚀
+Me gusta aprender creando proyectos, experimentar con nuevas tecnologías y seguir mejorando mis habilidades. 
 
 ---
 
@@ -42,7 +42,7 @@ Me gusta aprender creando proyectos, experimentar con nuevas tecnologías y segu
 
 <div align="center">
 
-**Gracias por visitar mi perfil** 👋
+**Gracias por visitar mi perfil** 
 
 [![GitHub](https://img.shields.io/badge/GitHub-Pamch1t0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pamch1t0)
 [![Email](https://img.shields.io/badge/Email-Contactarme-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:angel.garcia011108@gmail.com)
